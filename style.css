@@ -1,0 +1,16 @@
+
+<style>
+.header{
+    background-color: rgb(73, 73, 233);
+    height: 3cm;
+    width: 100%;
+    box-shadow: 1px 1px 1px rgb(179, 181, 228);
+}
+.form{
+    background-color: rgb(166, 206, 220);
+    height: 10cm;
+    width: 7cm;
+    box-shadow: 2px 2px 2px rgb(2, 87, 243);
+}
+
+</style>
